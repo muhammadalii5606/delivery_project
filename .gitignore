@@ -1,0 +1,24 @@
+# Python kesh fayllari
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual muhit (Virtual Environment) - Buni yuklash mutlaqo mumkin emas!
+venv/
+env/
+.env
+
+# Ma'lumotlar bazasi (Lokal baza fayllari bo'lsa)
+*.sqlite3
+*.db
+
+# Muhit sozlamalari (Maxfiy kalitlar saqlanadigan fayl)
+.env
+authjwt.secret
+
+# IDE sozlamalari (Visual Studio Code yoki PyCharm)
+.vscode/
+.idea/
+
+# Log fayllar
+*.log
